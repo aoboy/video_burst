@@ -1,7 +1,7 @@
 # Burst-Resilient Camera Stream Processing System
 
 > **Merged documentation: ARCHITECTURE + DESIGN + MODELING**
-> Reconstructed and merged from `kimi_web_output.txt` (a Kimi chat transcript that produced `README.md`, `ARCHITECTURE.md`, `DESIGN.md`, `MODELING.md`, and the Python simulator `cam_stream_sim.py`). This file consolidates the three substantive technical documents (Architecture, Design, Modeling) into a single reference.
+> Reconstructed and merged from `kimi_web_output.txt` (`README.md`, `ARCHITECTURE.md`, `DESIGN.md`, `MODELING.md`, and the Python simulator `cam_stream_sim.py`). This file consolidates the three substantive technical documents (Architecture, Design, Modeling) into a single reference.
 
 ---
 
